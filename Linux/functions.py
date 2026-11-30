@@ -8,7 +8,7 @@ longitude = "-74.005943"
 api_url = "https://api.sunrise-sunset.org/json?lat=" + latitude + "&lng=" + longitude + "&tzid=America/New_York" + "&date=" 
 
 gsettings_command = "gsettings set org.gnome.desktop.background picture-uri"
-wallpaper_path = "/home/sabby/Pictures/Automatic/"
+wallpaper_path = "///$HOME/.local/share/auto-wallpaper/"
 
 def get_twilight_api(date):
     response = requests.get(api_url + str(date))
@@ -43,7 +43,5 @@ def get_sunset_datetime(api_data, date):
 
 	return sunset_date_time_EST
 
-# changing wallpapers based on system light/dark theme currently not supported (both are run)
-def run_gsettings(wallpaper_name):
-	os.system(gsettings_command + " //" + wallpaper_path + wallpaper_name)
-	os.system(gsettings_command + "-dark //" + wallpaper_path + wallpaper_name)
+def set_wallpaper(wallpaper_name):
+	os.system(gsettings_command + wallpaper_path + wallpaper_name)
