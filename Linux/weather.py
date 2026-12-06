@@ -13,4 +13,3 @@ def get_condition():
     code = data_extracted['code']
     
     return code 
-    

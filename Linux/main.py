@@ -2,14 +2,9 @@ import datetime
 import functions
 import time
 import weather
-from pathlib import Path
 
+day_wallpaper = "TtCSAWE.jpeg"
 night_wallpaper = "wallhaven-9dqwqk.jpg"
-wallpaper_path = Path("~/.local/share/auto-wallpaper/" + night_wallpaper).expanduser()
-print(wallpaper_path)
-wallpaper_uri = wallpaper_path.as_uri()
-print(wallpaper_uri)
-functions.set_wallpaper(wallpaper_uri)
 
 while True:
 
@@ -29,6 +24,7 @@ while True:
     if(now > today_sunset):
         print("STATUS: it is after sunset and before midnight")
         tmmr_date = today_date + datetime.timedelta(days=1)
+        functions.set_wallpaper(night_wallpaper)
 
         while(today_date < tmmr_date):
             print("waiting for midnight")
@@ -37,6 +33,7 @@ while True:
     # if now is before sunrise wait until sunrise 
     elif(now < today_sunrise):
         print("STATUS: it is before sunrise the next day")
+        functions.set_wallpaper(day_wallpaper)
 
         while(now < today_sunrise):
             print("waiting for sunrise")
@@ -45,6 +42,7 @@ while True:
     # if now is after sunrise wait until sunset 
     else:
         print("STATUS: it is after sunrise and before sunset")
+        functions.set_wallpaper(day_wallpaper)
 
         while(now < today_sunset):
             print("wait for sunset and check wallpaper against weather")
