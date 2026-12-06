@@ -1,14 +1,13 @@
-import os
+import subprocess
 import requests
 import datetime
+
 
 latitude = "40.712784"
 longitude = "-74.005943"
 
 api_url = "https://api.sunrise-sunset.org/json?lat=" + latitude + "&lng=" + longitude + "&tzid=America/New_York" + "&date=" 
 
-gsettings_command = "gsettings set org.gnome.desktop.background picture-uri"
-wallpaper_path = "///$HOME/.local/share/auto-wallpaper/"
 
 def get_twilight_api(date):
     response = requests.get(api_url + str(date))
@@ -43,5 +42,6 @@ def get_sunset_datetime(api_data, date):
 
 	return sunset_date_time_EST
 
-def set_wallpaper(wallpaper_name):
-	os.system(gsettings_command + wallpaper_path + wallpaper_name)
+def set_wallpaper(wallpaper_uri):
+	print("test")
+	subprocess.run(["gsettings", "set", "org.cinnamon.desktop.background", "picture-uri", wallpaper_uri], check = True)
