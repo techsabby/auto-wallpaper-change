@@ -2,12 +2,15 @@ import datetime
 import functions
 import time
 import weather
+import os
 
 day_wallpaper = "TtCSAWE.jpeg"
 night_wallpaper = "wallhaven-9dqwqk.jpg"
 
 while True:
 
+    conditions = weather.get_condition()
+    print("Current weather condition: " + str(conditions))
     print("STATUS: auto-wallpaper is running...")
 
     today_date = datetime.date.today()                                          # example: 2026-06-18
