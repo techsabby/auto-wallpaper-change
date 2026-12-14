@@ -44,4 +44,5 @@ def get_sunset_datetime(api_data, date):
 def set_wallpaper(wallpaper_name):
 	wallpaper_path = Path("~/.local/share/auto-wallpaper/" + wallpaper_name).expanduser()
 	wallpaper_uri = wallpaper_path.as_uri()
+	print(wallpaper_uri)
 	subprocess.run(["gsettings", "set", "org.cinnamon.desktop.background", "picture-uri", wallpaper_uri], check = True)
