@@ -36,7 +36,7 @@ while True:
     # if now is before sunrise wait until sunrise 
     elif(now < today_sunrise):
         print("STATUS: it is before sunrise the next day")
-        functions.set_wallpaper(day_wallpaper)
+        functions.set_wallpaper(night_wallpaper)
 
         while(now < today_sunrise):
             print("waiting for sunrise")
