@@ -1,0 +1,9 @@
+[Unit]
+Description=Starts auto-wallpaper service on user login 
+After=default.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/Projects/auto-wallpaper-change/Linux/main.py
+
+[Install]
+WantedBy=default.target

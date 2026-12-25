@@ -1,0 +1,10 @@
+[Unit]
+Description=start auto-wallpaper 
+After=graphical-session.target
+
+[Service]
+ExecStart=/home/sabby/Projects/Auto-Wallpaper-Changer/venv/bin/python3 /home/sabby/Projects/Auto-Wallpaper-Changer/main.py
+ExecStartPre=/bin/sleep 30
+
+[Install]
+WantedBy=default.target
