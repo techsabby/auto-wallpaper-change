@@ -8,7 +8,6 @@ api_key = "key=" + api_key
 api_location = "&q=New_York"
 full_url = api_url_base + api_url_json + api_key + api_location
 
-
 def get_condition():
     print(full_url)
     response = requests.get(full_url)

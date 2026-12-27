@@ -2,7 +2,6 @@ import datetime
 import functions
 import time
 import weather
-import os
 
 day_wallpaper = "TtCSAWE.jpeg"
 night_wallpaper = "wallhaven-9dqwqk.jpg"
@@ -29,8 +28,8 @@ while True:
         tmmr_date = today_date + datetime.timedelta(days=1)
         functions.set_wallpaper(night_wallpaper)
 
+        print("waiting for midnight")
         while(today_date < tmmr_date):
-            print("waiting for midnight")
             time.sleep(60)
 
     # if now is before sunrise wait until sunrise 
@@ -38,8 +37,8 @@ while True:
         print("STATUS: it is before sunrise the next day")
         functions.set_wallpaper(night_wallpaper)
 
+        print("waiting for sunrise")
         while(now < today_sunrise):
-            print("waiting for sunrise")
             time.sleep(60)
 
     # if now is after sunrise wait until sunset 
@@ -47,6 +46,6 @@ while True:
         print("STATUS: it is after sunrise and before sunset")
         functions.set_wallpaper(day_wallpaper)
 
-        while(now < today_sunset):
-            print("wait for sunset and check wallpaper against weather")
+        print("wait for sunset and check wallpaper against weather")
+        while(now < today_sunset):  
             time.sleep(60)
