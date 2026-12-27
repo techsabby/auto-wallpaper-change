@@ -1,3 +1,4 @@
 Backup/
 Linux/__pycache__/
 Linux/log_file.log
+.venv/

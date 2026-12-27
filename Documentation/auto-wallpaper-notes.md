@@ -1,9 +1,3 @@
-**To do**
-
-- [ ] update set_wallpaper 
-
----
-
 **Working with dates** 
 
 | Code                                                 | Use                                                |
