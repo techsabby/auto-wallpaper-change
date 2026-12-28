@@ -1,7 +1,9 @@
 # automatic_wallpaper_change
 Changes wallpaper based on various factors such as time, location, or season.
 
-<img width="250" height="250" alt="seasonal change canvas" src="https://github.com/user-attachments/assets/a8032614-4757-4cc9-b27c-1f7a37a918e7" />
+<p align="center">
+  <img width="250" height="250" alt="seasonal change canvas" src="https://github.com/user-attachments/assets/a8032614-4757-4cc9-b27c-1f7a37a918e7" />
+</p>
 
 **Currently Working On:** Creating GUI 
 
