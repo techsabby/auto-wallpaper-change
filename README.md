@@ -12,18 +12,16 @@
   &emsp;●&ensp;GNOME integration
 </p>
 
----
+### Currently working on
 
-### Current working on
+- [ ] GUI
+- [ ] installation script
 
-- GUI
-- installation script
+### Implemented features
 
-### Progression
-
-- setup Python virtual environment for better maintainability 
-- configured environment variables to protect api keys
-- run as user service using systemd
-- wallpaper sets a day and night wallpaper accordingly 
-- during the day wallpaper changes based on input from weather api 
-- configured the wallpaper using gsettings 
+- [x] setup Python virtual environment for better maintainability 
+- [x] configured environment variables for API key management
+- [x] run as user service using systemd
+- [x] wallpaper sets a day and night wallpaper accordingly 
+- [x] during the day wallpaper changes based on input from weather api 
+- [x] configured the wallpaper using gsettings 
