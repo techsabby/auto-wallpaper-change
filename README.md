@@ -9,7 +9,8 @@ GUI and installation script
 ### Progression
 
 - setup venv for better maintainability 
-- configured enviornment variables to protect api keys 
+- configured enviornment variables to protect api keys
+- run as daemon on login using systemd
 - wallpaper sets a day and night wallpaper accordingly 
 - during the day wallpaper changes based on input from weather api 
 - configured the wallpaper using gsettings 
